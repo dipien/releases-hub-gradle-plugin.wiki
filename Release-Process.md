@@ -17,6 +17,8 @@ On the production branch execute the following commands:
 
     ./gradlew :closeGitHubMilestone
 
+Create a GitHub Release
+
 Release to Maven Central
 * Go to https://oss.sonatype.org
 * Log in
