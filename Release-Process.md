@@ -1,3 +1,9 @@
+## Initial Setup
+
+Install the Github Changelog Generator
+
+    gem install github_changelog_generator -v 1.13.2
+
 ## Release
 
 Merge the _master_ branch to the _production_ branch
