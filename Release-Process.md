@@ -13,15 +13,11 @@ On the master branch, increment the version executing one of the following comma
     ./gradlew :incrementMajorVersion -PVERSION_INCREMENT_BRANCH=master
     ./gradlew :incrementMinorVersion -PVERSION_INCREMENT_BRANCH=master
 
-On the production branch execute the following commands:
-
-    ./gradlew :closeGitHubMilestone --refresh-dependencies --stacktrace -PSNAPSHOT=false
-
 Create a GitHub Release
 
 On the production branch execute the following commands:
 
-    ./gradlew :closeGitHubMilestone :generateChangelog --stacktrace -PSNAPSHOT=false
+    ./gradlew :closeGitHubMilestone :generateChangelog --refresh-dependencies --stacktrace -PSNAPSHOT=false
     ./gradlew publish -PLOCAL_UPLOAD=false --stacktrace -PSNAPSHOT=false
 
 Release to Maven Central
