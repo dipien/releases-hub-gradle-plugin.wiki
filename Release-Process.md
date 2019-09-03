@@ -15,7 +15,7 @@ On the master branch, increment the version executing one of the following comma
 
 On the production branch execute the following commands:
 
-    ./gradlew :closeGitHubMilestone
+    ./gradlew :closeGitHubMilestone --refresh-dependencies --stacktrace -PSNAPSHOT=false
 
 Create a GitHub Release
 
