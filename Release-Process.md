@@ -13,6 +13,10 @@ On the master branch, increment the version executing one of the following comma
     ./gradlew :incrementMajorVersion -PVERSION_INCREMENT_BRANCH=master
     ./gradlew :incrementMinorVersion -PVERSION_INCREMENT_BRANCH=master
 
+On the production branch execute the following commands:
+
+    ./gradlew :closeGitHubMilestone
+
 Release to Maven Central
 * Go to https://oss.sonatype.org
 * Log in
