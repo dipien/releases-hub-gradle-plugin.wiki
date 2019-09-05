@@ -31,6 +31,6 @@ Merge the _production_ branch to the _master_ branch
 
 Verify the dependencies on Maven Central
 * Wait 10 minutes
-  * https://repo.maven.apache.org/maven2/com/releaseshub
+  * https://repo.maven.apache.org/maven2/com/releaseshub/
 * Or wait a couple of hours
   * http://search.maven.org/#search%7Cga%7C1%7Cg%3A%22com.releaseshub%22
