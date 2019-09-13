@@ -17,8 +17,7 @@ Create a GitHub Release
 
 On the production branch execute the following commands:
 
-    ./gradlew :closeGitHubMilestone :generateChangelog --refresh-dependencies --stacktrace -PSNAPSHOT=false
-    ./gradlew publish -PLOCAL_UPLOAD=false --stacktrace -PSNAPSHOT=false
+    ./gradlew :closeGitHubMilestone :generateChangelog publish -PLOCAL_UPLOAD=false -PSNAPSHOT=false --refresh-dependencies --stacktrace 
 
 Release to Maven Central
 * Go to https://oss.sonatype.org
