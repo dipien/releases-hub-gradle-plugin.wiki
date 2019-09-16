@@ -6,12 +6,7 @@ Install the Github Changelog Generator
 
 ## Release
 
-Merge the _master_ branch to the _production_ branch
-
-On the master branch, increment the version executing one of the following commands:
-
-    ./gradlew :incrementMajorVersion -PVERSION_INCREMENT_BRANCH=master
-    ./gradlew :incrementMinorVersion -PVERSION_INCREMENT_BRANCH=master
+Merge the _master_ branch to the _stable_ branch
 
 Create a GitHub Release
 
@@ -26,7 +21,12 @@ Release to Maven Central
 * Verify the dependencies
 * Check the repository, click on "Close" and then on "Release"
 
-Merge the _production_ branch to the _master_ branch
+Merge the _stable_ branch to the _master_ branch
+
+On the master branch, increment the version executing one of the following commands:
+
+    ./gradlew :incrementMajorVersion -PVERSION_INCREMENT_BRANCH=master
+    ./gradlew :incrementMinorVersion -PVERSION_INCREMENT_BRANCH=master
 
 Verify the dependencies on Maven Central
 * Wait 10 minutes
