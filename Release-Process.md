@@ -10,7 +10,7 @@ Merge the _master_ branch to the _stable_ branch
 
 Create a GitHub Release
 
-On the production branch execute the following command:
+On the _stable_ branch execute the following command:
 
     ./gradlew :closeGitHubMilestone :generateChangelog publish -PLOCAL_UPLOAD=false -PSNAPSHOT=false --refresh-dependencies --stacktrace 
 
