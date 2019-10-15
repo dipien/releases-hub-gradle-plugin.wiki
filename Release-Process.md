@@ -12,7 +12,7 @@ Create a GitHub Release
 
 On the _production_ branch execute the following command:
 
-    ./gradlew :closeGitHubMilestone :generateChangelog publish -PLOCAL_UPLOAD=false -PSNAPSHOT=false --refresh-dependencies --stacktrace 
+    ./gradlew :closeGitHubMilestone :generateChangelog publish publishPlugins -PLOCAL_UPLOAD=false -PSNAPSHOT=false --refresh-dependencies --stacktrace 
 
 Release to Maven Central
 * Go to https://oss.sonatype.org
