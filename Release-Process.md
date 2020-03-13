@@ -8,11 +8,11 @@ Install the Github Changelog Generator
 
 Merge the _master_ branch to the _production_ branch
 
-Create a GitHub Release
-
 On the _production_ branch execute the following command:
 
     ./gradlew :closeGitHubMilestone :generateChangelog publish publishPlugins -PLOCAL_UPLOAD=false -PSNAPSHOT=false --refresh-dependencies --stacktrace 
+
+Create a GitHub Release
 
 Release to Maven Central
 * Go to https://oss.sonatype.org
