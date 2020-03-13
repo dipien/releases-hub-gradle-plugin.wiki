@@ -2,7 +2,7 @@
 
 Install the Github Changelog Generator
 
-    gem install github_changelog_generator -v 1.13.2
+    gem install github_changelog_generator -v 1.15.0
 
 ## Release
 
