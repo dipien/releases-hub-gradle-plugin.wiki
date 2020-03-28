@@ -10,7 +10,7 @@ Merge the _master_ branch to the _production_ branch
 
 On the _production_ branch execute the following command:
 
-    ./gradlew :closeGitHubMilestone :generateChangelog publish publishPlugins -PLOCAL_UPLOAD=false -PSNAPSHOT=false --refresh-dependencies --stacktrace 
+    ./gradlew :closeGitHubMilestone :generateChangelog publish publishPlugins -PLOCAL_UPLOAD=false -PSNAPSHOT=false --refresh-dependencies --stacktrace --no-parallel
 
 Create a GitHub Release
 
